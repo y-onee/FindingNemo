@@ -1,0 +1,9 @@
+Vessel - shards on org_id, data: ORG1, ORG1, ORG1, ORG3, ORG2, ORG1, ORG3, ORG2, ORG1, ORG3
+VesselPosition - shards on mmsi, data: MMSI1, MMSI1, MMSI1, MMSI2, MMSI2, MMSI2, MMSI1, MMSI2, MMSI1, MMSI2
+Alert - shards on zone_id, data: Z001, Z002, Z003, Z004, Z001, Z005, Z002, Z006, Z003, Z007
+SpeciesDetection - shards on station_id, data: STN1, STN1, STN1, STN2, STN2, STN2, STN3, STN3, STN3, STN4
+EnvironmentalCondition - shards on station_id, data: STN1, STN1, STN1, STN2, STN2, STN2, STN3, STN3, STN3, STN4
+SensorStation - shards on region_code, data: north, central, north, central, central, north, north, central, central, central
+ProtectedZone - shards on region_code, data: north, central, north, central, central, north, central, central, north, north
+MarineEcoregion - shards on ecoregion_id, data: E001-E010
+WaterBody - shards on waterbody_id, data: WB001-WB010

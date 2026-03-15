@@ -1,0 +1,7 @@
+# GDC Replication Configuration
+# Format: database.table: [replica nodes]
+# Example: db1.users: [Node1, Node2, Node3]
+
+testdb.users:
+  replicas: [Slave2, Slave3]
+
